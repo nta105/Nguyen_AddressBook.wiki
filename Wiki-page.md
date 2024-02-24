@@ -28,7 +28,32 @@ UML diagram
 ![](https://github.com/nta105/Nguyen_AddressBook/blob/main/UML%20diagram.png)
 
 Section D:
+D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file
 
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D1.png)
+
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D1-2.png)
+
+Here is the content of the entry.txt file
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D1-3.png)
+
+
+D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
+
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D2.png)
+
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D2-2.png)
+
+
+D.3) Work Intsance 3: immediately folllowing D.2 do a removal of a entry followed by a listing
+
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D3.png)
+
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D3-2.png)
+
+D.4) Work Instance 4: immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
+
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20D4.png)
 
 Section E:
 
@@ -37,3 +62,6 @@ Screenshot of code tree:
 
 Screenshot of commits:
 ![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20of%20commits.png)
+
+Section F : Demonstrate Project
+https://youtu.be/BWZUOZayBhA
