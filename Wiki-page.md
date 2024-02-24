@@ -1,22 +1,21 @@
-Section A: Description
-
+Section A: Description of the Java Address Book System
 A.1) State of System
-Our system is fully functional with all features working as designed. Comprehensive testing, including unit and integration tests, has been conducted to ensure functionality and robustness. Debugging processes, including the use of breakpoints, have not identified any unresolved issues. The system includes comprehensive error handling to maintain stability under various conditions, indicating readiness for deployment without known defects.
+The Java Address Book system is fully operational, performing all intended functionalities without any issues. A comprehensive suite of tests, including unit and integration tests, has been conducted to ensure the system's functionality and robustness. Detailed debugging processes, utilizing breakpoints and methodical code inspection, have been implemented to efficiently identify and resolve potential issues. The system is equipped with extensive error handling capabilities to ensure stability under various operational conditions, demonstrating its readiness for deployment.
 
-A.2) List of Classes
+A.2) List of Classes and Their Functionalities
+* AddressBookApplication: Acts as the entry point for the application. It initializes the AddressBook, sets up a Scanner for input handling, and invokes the Menu to manage user interactions. This setup ensures all components are ready for the application's operation.
 
-Main Classes:
-* AddressBookApplication: Initializes and orchestrates the application flow, setting up the user interface.
-* Menu: Handles user interface interactions, processing user inputs and commands.
-* AddressBook: Manages address book entries, utilizing TreeMap<String, TreeSet<AddressEntry>> for efficient data organization and access.
-* AddressEntry: Defines the structure for individual entries in the address book, including personal and contact details.
+* Menu: Manages the user interface, enabling interactions between the user and the application. It offers options to load entries from a file, add a new entry, remove an existing entry, find entries, list all entries, and quit the application. Actions are executed based on user inputs, processed through a Scanner.
 
-Test Classes:
-* AddressBookTest: Tests the functionality of the AddressBook class, ensuring correct operation across its methods.
-* AddressEntryTest: Focuses on testing the AddressEntry class, verifying the integrity and correctness of entry data.
-* MenuTest: Verifies the Menu class's ability to handle user inputs and execute the corresponding actions accurately.
-* This structure ensures a robust and maintainable system, with a clear division between application logic and testing concerns.
+* AddressBook: At the core of the application, this class manages a collection of AddressEntry objects. It employs a TreeMap<String, TreeSet<AddressEntry>> for storing entries alphabetically by the last name, facilitating efficient retrieval and manipulation. The TreeMap structure ensures operations such as adding, removing, and searching are performed with logarithmic time complexity relative to the number of entries, enhancing efficiency as the address book expands.
 
+* AddressEntry: Represents an individual entry in the Address Book, containing personal and contact information like name, address, phone number, and email. This class is streamlined for easy data management, with straightforward methods to set and retrieve information.
+
+* MenuTest: Executes unit testing for the Menu class, simulating user input to assess the functionality of menu options. This includes testing the addition and removal of entries, listing entries, and quitting the application. Mockito is utilized to mock the AddressBook dependency, facilitating isolated testing of the Menu class.
+
+* AddressBookTest: Undertakes unit tests on the AddressBook class, confirming its capability to accurately add and remove entries, list entries, and find entries based on a given prefix. It rigorously tests the system's core functionalities to ensure they operate as expected.
+
+* AddressEntryTest: Targets the AddressEntry class for testing, ensuring the constructor appropriately initializes an entry with specified details and that all setters and getters operate correctly.
 
 Section B: Javadoc
 
