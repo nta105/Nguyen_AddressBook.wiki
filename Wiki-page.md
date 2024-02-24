@@ -19,5 +19,6 @@ Test Classes:
 
 
 Section B: Javadoc
-https://github.com/nta105/Nguyen_AddressBook/blob/main/index.html
+https://nta105.github.io/Nguyen_AddressBook/
+
 
