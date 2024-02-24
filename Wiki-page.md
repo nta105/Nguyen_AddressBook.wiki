@@ -24,5 +24,16 @@ https://nta105.github.io/Nguyen_AddressBook/
 
 Section C: UML/Design: 
 
-UML diagram.png
+UML diagram
 ![](https://github.com/nta105/Nguyen_AddressBook/blob/main/UML%20diagram.png)
+
+Section D:
+
+
+Section E:
+
+Screenshot of code tree:
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20of%20code%20tree.png)
+
+Screenshot of commits:
+![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20of%20commits.png)
