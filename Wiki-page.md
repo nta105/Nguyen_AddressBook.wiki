@@ -19,6 +19,7 @@ Test Classes:
 
 
 Section B: Javadoc
+
 https://nta105.github.io/Nguyen_AddressBook/
 
 
@@ -64,4 +65,5 @@ Screenshot of commits:
 ![](https://github.com/nta105/Nguyen_AddressBook/blob/main/Screenshot%20of%20commits.png)
 
 Section F : Demonstrate Project
+
 https://youtu.be/BWZUOZayBhA
